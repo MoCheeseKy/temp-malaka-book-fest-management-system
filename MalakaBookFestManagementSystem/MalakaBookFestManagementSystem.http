@@ -1,0 +1,6 @@
+@MalakaBookFestManagementSystem_HostAddress = http://localhost:5194
+
+GET {{MalakaBookFestManagementSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
